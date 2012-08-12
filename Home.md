@@ -9,7 +9,7 @@ The framework distribution includes unit tests.
 * [Demo: Employee Admin](https://github.com/PureMVC/puremvc-python-demo-wxpython-employeeadmin/wiki)
 
 ## Status
-Production - [Version 1.0.3](https://github.com/PureMVC/puremvc-python-standard-framework/blob/master/version.txt)
+Production - [Version 1.2](https://github.com/PureMVC/puremvc-python-standard-framework/blob/master/version.txt)
 
 ## Platforms / Technologies
 * [Python](http://en.wikipedia.org/wiki/Python_(programming_language\))
