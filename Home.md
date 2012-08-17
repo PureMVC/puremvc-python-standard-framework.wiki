@@ -1,7 +1,7 @@
 ## [PureMVC](http://puremvc.github.com/) Python Standard Framework
 PureMVC is a lightweight framework for creating applications based upon the classic [Model-View-Controller](http://en.wikipedia.org/wiki/Model-view-controller) design meta-pattern. This is a Python port of the [AS3 reference implementation of the Standard Version](https://github.com/PureMVC/puremvc-as3-standard-framework/wiki).
 
-The framework distribution includes unit tests.
+The unit tests are included in this repository.
 
 * [API Docs](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/docs/Python/docs&desc=PureMVC%20API%20Docs:%20PureMVC%20Standard%20for%20Python)
 * [Discussion](http://forums.puremvc.org/index.php?board=76.0)
