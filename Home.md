@@ -12,7 +12,7 @@ The unit tests are included in this repository.
 * [Demo: Employee Admin](https://github.com/PureMVC/puremvc-python-demo-wxpython-employeeadmin/wiki)
 
 ## Status
-Production - [Version 1.3](https://github.com/PureMVC/puremvc-python-standard-framework/blob/master/version.txt)
+Production - [Version 1.3] https://github.com/PureMVC/puremvc-python-standard-framework/pull/1
 
 ## Platforms / Technologies
 * [Python](http://en.wikipedia.org/wiki/Python_(programming_language\))
