@@ -10,6 +10,7 @@ The unit tests are included in this repository.
 ## Demos
 * [Demo: Blog](https://github.com/PureMVC/puremvc-python-demo-gae-blog/wiki)
 * [Demo: Employee Admin](https://github.com/PureMVC/puremvc-python-demo-wxpython-employeeadmin/wiki)
+* [Demo: Minimalist](https://github.com/PureMVC/puremvc-python-demo-wxpython-minimalist/wiki)
 
 ## Status
 Production - [Version 1.3] (https://github.com/PureMVC/puremvc-python-standard-framework/pull/1)
